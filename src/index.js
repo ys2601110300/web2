@@ -1,6 +1,7 @@
-import React, {Children} from 'react';
+import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
+import EyeCareApp from './기말고사 과제/EyeCareApp';
 //  import App from './App';
 //  import TodolistApp from './01/TodoListApp';
 // import Library from "./03/enhanced_css/Library";
@@ -29,7 +30,7 @@ import reportWebVitals from './reportWebVitals'
 //import SignUpDialog from "./13/ex3/SignUpDialog";
 //import Airbnb from "./13/airbnb/Airbnb";
 //import MainContent from "./14/MainContent";
-import DarkOrLight from "./14/DarkOrLight";
+//import DarkOrLight from "./14/DarkOrLight";
 //import AttendanceCardBook from "./10/ex2/AttendanceCardBook";
 //import Dialog from "./13/ex3/Dialog";
 //import MyButton from "./08/MyButton";
@@ -53,7 +54,7 @@ const root = ReactDOM.createRoot(document.getElementById('root'));
 setInterval(() => {
     root.render(
         <React.StrictMode>
-            <DarkOrLight/>>
+            <EyeCareApp />
         </React.StrictMode>
         );
     }, 1000
